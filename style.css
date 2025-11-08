@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+body{
+    background-color: rgb(119, 119, 209);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+header{
+    background-color: aquamarine;
+    color:white;
+    padding: 20px 0;
+    text-align: center;
+
+}
+header h1{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+
+nav a{
+    color: #4f4da8;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+
+}
+
+nav a:hover{
+    color: aliceblue;
+}
+h2{
+    text-align: center;
+}
+p{
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: justify;
+}
+ol{
+    list-style: none;
+    text-align: center;
+}
+ol li{
+    margin: 5px 0;
+}
+form{
+    text-align: center;
+    margin-top: 20px;
+}
+input{
+    padding: 8px;
+    margin-bottom: 10px;
+    width: 250px;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+}
+button{
+    width: 200px;
+    padding: 5px;
+    border: 1px;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    background-color: black;
+    color: #4f4da8;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #ccc;
+}
+
+#card{
+    background-color: #ccc;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(94, 39, 39, 0.7);
+}
+#card footer p{
+    text-align: center;
+}
+.details{
+    background-color: #ccc;
+    width: 300px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 1px solid #333;
+    text-align: center;
+    border-radius: 9px;
+}
+.details h3{
+    color: rgb(158, 184, 175);
+    margin-bottom: 7px;
+    
+}
+.details h4{
+    color: #666;
+    margin-bottom: 14px ;
+}
+.details  p{
+    color: #444;
+    font-size: 14px;
+    margin: 5px 0;
+
+}
+.details button{
+    margin-top: 11px;
+    padding: 8px 13px;
+    border: none;
+    background-color: #00bcd4;
+    color: white;
+    border-radius: 4px;
+}
+.details button:hover{
+    background-color: #0097a7;
+}
+.details img{
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
